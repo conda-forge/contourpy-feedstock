@@ -12,7 +12,7 @@ source:
   sha256: 1d40b8032984dab608eb438a4fa1b075be39209cc02e762458da106082568d95
 
 build:
-  number: 2
+  number: 3
   skip: match(python, "<3.12")
 
 requirements:
@@ -30,7 +30,7 @@ requirements:
     - pip
     - meson-python >=0.18.0
     - ninja
-    - pkg-config
+    - pkgconf
     - pybind11 >=2.13.2,!=2.13.3
     - python
   run:
