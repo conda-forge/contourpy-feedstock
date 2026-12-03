@@ -30,7 +30,7 @@ requirements:
     - pip
     - meson-python >=0.18.0
     - ninja
-    - pkg-config
+    - pkgconf
     - pybind11 >=2.13.2,!=2.13.3
     - python
   run:
